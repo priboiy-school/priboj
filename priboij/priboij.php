@@ -2,14 +2,14 @@
 /**
  *
  * @link              https://github.com/priboij-school/priboij
- * @since             1.0.1
+ * @since             1.1.0
  * @package           Priboij
  *
  * @wordpress-plugin
  * Plugin Name:       ГБОУ ООШ с. Прибой
  * Plugin URI:        https://github.com/priboij-school/priboij
  * Description:       Плагин для сайта школы ГБОУ ООШ с. Прибой
- * Version:           1.0.1
+ * Version:           1.1.0
  * Author:            ProjectSoft
  * Author URI:        https://github.com/ProjectSoft-STUDIONIONS/
  * License:           GPL-2.0+
@@ -22,7 +22,7 @@ if ( ! defined( 'WPINC' ) ) {
 	die;
 }
 
-define( 'PRIBOIJ_VERSION', '1.0.0' );
+define( 'PRIBOIJ_VERSION', '1.1.0' );
 define( 'PRIBOIJ_NAME' , dirname(plugin_basename(__FILE__)));
 function activate_priboij() {
 	// Priboij_Activator::activate();
@@ -137,8 +137,8 @@ function run_priboij() {
 		remove_filter('comment_text_rss',             'wp_staticize_emoji');
 	});
 
-	add_action( 'wp_head', 'wpschool_insert_header', 100 );
-	add_action( 'admin_head', 'wpschool_insert_header', 100 );
+	add_action( 'wp_head', 'wpschool_insert_header', 1 );
+	add_action( 'admin_head', 'wpschool_insert_header', 1 );
 	//
 	require_once(dirname(__FILE__) . '/Video.php');
 	// require_once(dirname(__FILE__) . '/WpRunClass.php');

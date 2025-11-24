@@ -104,6 +104,18 @@ module.exports = function(grunt) {
 						'src/admin.less'
 					]
 				}
+			},
+			"noto-color-emoji": {
+				options: {
+					modifyVars: {
+						fontpath: 'https://priboj.minobr63.ru/wp-content/uploads/fonts'
+					}
+				},
+				files : {
+					'priboij/css/noto-color-emoji.css' : [
+						'src/noto-color-emoji.less'
+					]
+				}
 			}
 		},
 		autoprefixer: {
@@ -150,6 +162,7 @@ module.exports = function(grunt) {
 			minify: {
 				files: {
 					'priboij/css/main.min.css' : ['priboij/css/main.css'],
+					'priboij/css/noto-color-emoji.min.css': ['priboij/css/noto-color-emoji.css'],
 					'priboij/css/admin.min.css' : ['priboij/css/admin.css'],
 					'priboij/css/jquery.fancybox.min.css' : ['priboij/css/jquery.fancybox.css']
 				}
