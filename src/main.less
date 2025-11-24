@@ -147,3 +147,88 @@ figure {
 	clear: both;
 }
 
+body {
+	.bvi-body {
+		&[data-bvi-fontsize] {
+			h1,
+			h2,
+			h3,
+			h4,
+			h5,
+			h6 {
+				line-height: normal;
+			}
+		}
+		&[data-bvi-theme] {
+			.tm-top-block {
+				.tm-navbar {
+					position: relative;
+					z-index: 10;
+				}
+			}
+		}
+	}
+	.tm-headerbar {
+		.tm-search {
+			form {
+				float: right;
+				margin-bottom: .5em;
+			}
+		}
+		.bvi-shortcode {
+			font-size: 74%;
+			.bvi-svg-eye {
+				width: 1em;
+				height: 1.2em;
+				font-size: 2em;
+			}
+		}
+	}
+	.tm-main-bottom {
+		.sites {
+			margin-left: -25px;
+			margin-right: -25px;
+			display: -ms-flexbox;
+			display: flex;
+			-ms-flex-direction: row;
+			flex-direction: row;
+			-ms-flex-wrap: wrap;
+			flex-wrap: wrap;
+			-ms-flex-pack: center;
+			justify-content: center;
+			&-link {
+				width: 230px;
+				margin-bottom: 30px;
+				padding-left: 15px;
+				padding-right: 15px;
+				a {
+					display: block;
+					height: 100%;
+					img {
+							box-shadow: 0 0 1px #000, 0 0 0 #ccc;
+							transition: all .4s ease;
+							-ms-transform: scale(1);
+							transform: scale(1);
+					}
+					&:hover {
+						img {
+							box-shadow: 0 0 1px #000, 0 0 10px #ddd;
+							-ms-transform: scale(1.1);
+							transform: scale(1.1);
+						}
+					}
+				}
+			}
+		}
+	}
+	a {
+		&.bvi-open {
+			&,
+			&:hover,
+			&:focus,
+			&:active {
+				text-decoration: none !important;
+			}
+		}
+	}
+}
