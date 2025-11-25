@@ -5,7 +5,7 @@
 ![Size](https://img.shields.io/github/repo-size/priboij-school/priboij?style=for-the-badge)
 ![food-uploader-plugin.zip](https://img.shields.io/github/downloads/priboij-school/priboij/total?style=for-the-badge)
 
-WordPress Плагин для сайта школы ГБОУ ООШ с. Парфёновка.
+WordPress Плагин для сайта школы ГБОУ ООШ пос. Прибой.
 
 ## Скачать
 

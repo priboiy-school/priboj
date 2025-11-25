@@ -151,6 +151,15 @@ function run_priboij() {
 	
 }
 
+// Add custom stylesheet to TinyMCE editor
+if ( ! function_exists('tdav_css') ) {
+    function tdav_css($wp) {
+    $wp .= ',' . get_bloginfo('stylesheet_directory') . '/editor-style.css';
+        return $wp;
+    }
+}
+add_filter( 'mce_css', 'tdav_css' );
+
 run_priboij();
 
 // Собственный RSS

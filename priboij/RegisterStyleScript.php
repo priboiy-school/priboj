@@ -12,7 +12,7 @@ class RegisterStyleScript {
 	
 	static function add_theme_scripts() {
 		$url = site_url('/wp-content/plugins/' . PRIBOIJ_NAME, '');
-		wp_deregister_script( 'jquery-core' );
+		//wp_deregister_script( 'jquery-core' );
 		add_filter( 'w3tc_can_print_comment', '__return_false', 10, 1 );
 		wp_enqueue_style (
 			'notocolor',

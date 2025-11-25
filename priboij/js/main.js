@@ -75,7 +75,7 @@
 	/**
 	 * Клик на ссылке изображения в контенте
 	 */
-	.on('click', ".entry-content a[href$='.jpg'], .entry-content a[href$='.jpeg'], .entry-content a[href$='.png'], .entry-content a[href$='.gif'], .entry-content a[href$='.webp']", e => {
+	.on('click', ".entry-content a[href$='.jpg'], .entry-content a[href$='.jpeg'], .entry-content a[href$='.png'], .entry-content a[href$='.gif'], .entry-content a[href$='.webp'], .wp-block-gallery a[href$='.jpg'], .wp-block-gallery a[href$='.jpeg'], .wp-block-gallery a[href$='.png'], .wp-block-gallery a[href$='.gif'], .wp-block-gallery a[href$='.webp']", e => {
 		let target = e.target.nodeName == "A" ? $(e.target) : $(e.target).closest('a');
 		// Если существует
 		// и нет атрибута data-fancybox

@@ -7,6 +7,7 @@ if ( ! defined( 'WPINC' ) ) {
 class VideoShortCode {
 	static function init(){
 		add_shortcode( 'video', array(__CLASS__, 'ps_video_function') );
+		add_shortcode( 'site_video', array(__CLASS__, 'ps_video_function') );
 	}
 
 	static function ps_video_function($atts){

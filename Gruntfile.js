@@ -102,6 +102,9 @@ module.exports = function(grunt) {
 					],
 					'test/css/admin.css' : [
 						'src/admin.less'
+					],
+					'test/css/editor-style.css' : [
+						'src/editor-style.less'
 					]
 				}
 			},
@@ -136,6 +139,9 @@ module.exports = function(grunt) {
 					'test/css/jquery.fancybox.css' : [
 						'test/css/jquery.fancybox.css'
 					],
+					'test/css/editor-style.css' : [
+						'test/css/editor-style.css'
+					],
 				}
 			}
 		},
@@ -150,7 +156,10 @@ module.exports = function(grunt) {
 					],
 					'priboij/css/jquery.fancybox.css': [
 						'test/css/jquery.fancybox.css'
-					]
+					],
+					'priboij/css/editor-style.css' : [
+						'test/css/editor-style.css'
+					],
 				}
 			}
 		},
@@ -164,7 +173,8 @@ module.exports = function(grunt) {
 					'priboij/css/main.min.css' : ['priboij/css/main.css'],
 					'priboij/css/noto-color-emoji.min.css': ['priboij/css/noto-color-emoji.css'],
 					'priboij/css/admin.min.css' : ['priboij/css/admin.css'],
-					'priboij/css/jquery.fancybox.min.css' : ['priboij/css/jquery.fancybox.css']
+					'priboij/css/jquery.fancybox.min.css' : ['priboij/css/jquery.fancybox.css'],
+					'priboij/css/editor-style.min.css': ['priboij/css/editor-style.css'],
 				}
 			}
 		},
